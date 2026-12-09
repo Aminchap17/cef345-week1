@@ -1,7 +1,7 @@
 const products = [
     {
         name: "Sugar",
-        qty: 4,
+        qty: 2,
         minQty: 5,
         costPrice: 500,
         sellingPrice: 800
