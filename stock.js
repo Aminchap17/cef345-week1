@@ -23,7 +23,7 @@ const products = [
 ];
 
 function getLowStockProducts() {
-    return products.filter(p => p.qty <= p.minQty);
+    return products.filter(p => p.qty < p.minQty);
 }
 
 console.log("STOCK REPORT");
