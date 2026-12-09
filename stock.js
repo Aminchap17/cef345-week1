@@ -25,9 +25,13 @@ const products = [
 function getLowStockProducts() {
     return products.filter(p => p.qty < p.minQty);
 }
+function profitPerUnit(p) {
+    return p.sellingPrice - p.costPrice;
+}
 
 console.log("STOCK REPORT");
 
 console.log("Low stock products:");
 
 console.log(getLowStockProducts());
+console.log("Profit per unit:", profitPerUnit(products[0]));
